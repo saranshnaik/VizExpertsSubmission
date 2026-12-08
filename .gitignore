@@ -1,0 +1,5 @@
+AI_sample_CAD/
+*.zip
+_Review/
+CAD_vs_Real_Part_Presence.ipynb
+.ipynb_checkpoints/
