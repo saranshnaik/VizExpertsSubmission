@@ -1,5 +1,12 @@
-AI_sample_CAD/
-*.zip
-_Review/
-CAD_vs_Real_Part_Presence.ipynb
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/.gitignore
+!/output/
+/output/*
+!/output/part_check_output.ipynb
+!/output/result_images/
+!/README.md
+!/solution/
+
+# Generated inside the allowed folders
 .ipynb_checkpoints/
